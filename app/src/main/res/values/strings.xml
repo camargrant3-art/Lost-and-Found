@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">MirrorCheck</string>
+    <string name="app_tagline">On-Device Face &amp; Privacy Check</string>
+
+    <!-- Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_check">Platforms</string>
+    <string name="nav_protect">Protect</string>
+    <string name="nav_history">Vault</string>
+
+    <!-- Top bar & theme -->
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_privacy_badge">On-device processing only</string>
+    <string name="badge_on_device">ON-DEVICE</string>
+
+    <!-- Scan screen -->
+    <string name="scan_hero_title">Check where your photo leads</string>
+    <string name="scan_hero_subtitle">Detect faces locally, inspect hidden GPS or camera metadata, and launch verified searches across social platforms.</string>
+    <string name="btn_pick_photo">Choose Photo</string>
+    <string name="btn_take_photo">Camera</string>
+    <string name="btn_rescan">Analyze Again</string>
+    <string name="btn_check_platforms">Check Platforms</string>
+    <string name="btn_share_face">Share Face Crop</string>
+    <string name="btn_share_photo">Share Full Photo</string>
+    <string name="btn_save_safe_copy">Save Safe Copy</string>
+    <string name="scan_analyzing">Scanning on-device…</string>
+    <string name="scan_exif_title">Hidden Metadata (EXIF)</string>
+    <string name="scan_exif_gps_alert">GPS location embedded</string>
+    <string name="scan_exif_clean">No GPS coordinates detected</string>
+    <string name="scan_face_empty_title">Select or capture a photo</string>
+    <string name="scan_face_empty_body">Photos stay strictly on your phone. MirrorCheck uses local ML Kit face detection and never uploads images to our servers.</string>
+    <string name="scan_camera_denied">Camera permission is needed to capture a selfie. You can also choose a photo with zero permissions.</string>
+    <string name="scan_no_faces">No clear face detected. Try a brighter, front-facing photo — metadata inspection still ran.</string>
+    <string name="scan_safe_copy_saved">Metadata-stripped safe copy saved to your Photos gallery.</string>
+    <string name="scan_safe_copy_failed">Could not save safe copy. Please try again.</string>
+
+    <!-- Platforms screen -->
+    <string name="platforms_title">Social &amp; Web Check</string>
+    <string name="platforms_transparency">Social networks restrict automated facial scraping by policy. MirrorCheck prepares your photo and targeted queries, tracks what is still checking, and opens official searches directly.</string>
+    <string name="platforms_identity_title">My Public Search Info</string>
+    <string name="platforms_identity_hint">Enter your own name, handle, birthday, country, or city to build real public search links. Data stays on this device.</string>
+    <string name="label_full_name">Full name or alias</string>
+    <string name="label_primary_handle">Primary @username</string>
+    <string name="label_email_domain">Email or domain (optional)</string>
+    <string name="label_city_keyword">City or keyword (optional)</string>
+    <string name="label_birth_date">Birthday or year (optional)</string>
+    <string name="label_country">Country (optional)</string>
+    <string name="btn_save_identity">Save &amp; Update Queries</string>
+    <string name="btn_launch_next">Launch Next Check</string>
+    <string name="section_social_platforms">Social Media Platforms</string>
+    <string name="section_reverse_image">Visual &amp; Face Search Engines</string>
+    <string name="section_public_records">Public &amp; Government Info</string>
+    <string name="public_records_disclaimer">Independent directory only — not affiliated with, endorsed by, or connected to any government agency or law enforcement. Private police databases cannot be accessed by consumer apps. Links open official public web portals directly.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_checking">Checking</string>
+    <string name="filter_found">Found</string>
+    <string name="filter_clean">Clean</string>
+    <string name="filter_ready">Pending</string>
+    <string name="status_ready">Pending</string>
+    <string name="status_checking">Still Checking</string>
+    <string name="status_clean">Clean</string>
+    <string name="status_found">Found</string>
+    <string name="status_removal">Removal Req.</string>
+
+    <!-- Platform Detail Sheet -->
+    <string name="btn_open_search">Open Official Search</string>
+    <string name="btn_share_to_engine">Send Face Photo</string>
+    <string name="btn_open_removal">Open Removal / Privacy</string>
+    <string name="label_found_url">Link where photo or info appeared</string>
+    <string name="label_notes">Audit notes</string>
+    <string name="btn_save_status">Save Status</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Protect screen -->
+    <string name="protect_title">Protect &amp; Opt Out</string>
+    <string name="protect_hero_subtitle">Track your audit coverage and remove exposed photos from search indexes and social platforms.</string>
+    <string name="protect_guides_title">Removal &amp; Opt-Out Playbooks</string>
+    <string name="protect_tips_title">Photo Hygiene Checklist</string>
+    <string name="btn_open_guide_link">Open Official Page</string>
+
+    <!-- History / Vault screen -->
+    <string name="vault_title">Local Scan Vault</string>
+    <string name="vault_subtitle">All scan history and photos stay exclusively in private device storage with cloud backup disabled.</string>
+    <string name="vault_empty_title">No local checks yet</string>
+    <string name="vault_empty_body">Run your first on-device scan to inspect face framing and hidden EXIF metadata.</string>
+    <string name="btn_wipe_all">Wipe All Local Data</string>
+    <string name="dialog_wipe_title">Wipe all local data?</string>
+    <string name="dialog_wipe_body">This permanently deletes all saved scan thumbnails, EXIF logs, search info, and platform statuses from this device.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="cd_delete_scan">Delete scan record</string>
+    <string name="cd_scan_hero">Optical lens scanner graphic</string>
+    <string name="cd_privacy_shield">Frosted glass privacy shield illustration</string>
+    <string name="cd_scanned_photo">Selected photo for on-device face analysis</string>
+    <string name="cd_face_crop">Cropped primary face preview</string>
+    <string name="cd_history_thumb">Saved scan thumbnail</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Lost and Found ",
+  "description": "Privacy-first on-device face scan, EXIF metadata inspector, and social media self-audit hub to find and protect your online footprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
